@@ -21,6 +21,16 @@ function isPackPlan(
   return plan.startsWith("pack_");
 }
 
+function trackSubscriptionClick(): void {
+  window.dataLayer ??= [];
+  // gtag consumes Arguments objects from the existing dataLayer queue.
+  function pushEvent(_command: string, _event: string): void {
+    // biome-ignore lint/complexity/noArguments: GA4 requires the gtag command format.
+    window.dataLayer?.push(arguments);
+  }
+  pushEvent("event", "subscription_button_click");
+}
+
 /**
  * 所有分支都套同一层 .pricing-action：
  * 间距由 .plan-card .pricing-action 提供，免费卡片用的是同一个类，
@@ -118,6 +128,9 @@ export function PricingAction({
         <Link
           className="solid-button"
           href={`/login?next=${encodeURIComponent(localizedPath("/pricing", locale))}`}
+          onClick={() => {
+            if (!pack) trackSubscriptionClick();
+          }}
         >
           {t("signInToStart")}
         </Link>
@@ -131,6 +144,7 @@ export function PricingAction({
         className="solid-button"
         type="button"
         onClick={() => {
+          if (!pack) trackSubscriptionClick();
           if (locale === "ar") {
             setShowArabicCheckoutNotice(true);
           } else {
