@@ -38,6 +38,12 @@ export async function SiteDocument({
       className={`${localTypeface.variable} h-full antialiased`}
     >
       <head>
+        <script
+          defer
+          src="https://www.pvuv.ai/f.js"
+          data-site="zAeTwZTs"
+          data-api="https://in.pvuv.ai"
+        />
         <meta name="msvalidate.01" content="896C512198E90A6BC88DC962F259BC8B" />
         <meta name="baidu-site-verification" content="codeva-DuEQZjohwj" />
         {process.env.NODE_ENV === "development" && (
