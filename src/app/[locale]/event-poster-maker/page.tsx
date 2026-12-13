@@ -142,7 +142,7 @@ export default async function EventPosterPage({ params }: RouteParams) {
             <summary>Can I try the event poster maker free?</summary>
             <p>
               Yes. Guests can try one watermarked preview after a 45-second queue. Eligible free
-              accounts receive 20 welcome credits via Google and download with a
+              accounts receive 20 welcome credits on signup and download with a
               watermark. Check the studio and{" "}
               <Link href="/pricing">pricing page</Link> for current limits; free
               use is limited.

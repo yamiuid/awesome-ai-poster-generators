@@ -60,7 +60,7 @@ const howToSteps = [
   {
     label: "04 / KEEP",
     title: "Download your favorite direction.",
-    body: "Guests get one watermarked 1K Low preview; Google signups receive 20 credits for about ten watermarked 1K Low posters. Credit packs and subscriptions unlock watermark-free downloads, no added queue, and batch generation.",
+    body: "Guests get one watermarked 1K Low preview; new accounts receive 20 credits for about ten watermarked 1K Low posters. Credit packs and subscriptions unlock watermark-free downloads, no added queue, and batch generation.",
     image: "/how-to/download-poster.svg",
     alt: "A finished poster being downloaded from the poster studio.",
   },

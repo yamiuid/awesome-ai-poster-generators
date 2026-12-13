@@ -60,7 +60,7 @@ describe("guest lifetime limit", () => {
       code: "GUEST_LIMIT_REACHED",
       status: 429,
       message:
-        "You have used your free guest preview. Continue with Google for 20 welcome credits (about 10 watermarked 1K Low posters).",
+        "You have used your free guest preview. Sign up for 20 welcome credits (about 10 watermarked 1K Low posters).",
     });
   });
 });

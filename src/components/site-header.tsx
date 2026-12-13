@@ -229,6 +229,7 @@ export function SiteHeader({
   const account = useHeaderAccount(initialAuth);
   const [open, setOpen] = useState(false);
   const [loginOpen, setLoginOpen] = useState(false);
+  const [bannerDismissed, setBannerDismissed] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -259,6 +260,14 @@ export function SiteHeader({
   }, []);
 
   return (
+    <>
+    {variant === "global" && account && !account.userId && !bannerDismissed && (
+      <div className="signup-banner">
+        <span>{t("signupOffer")}</span>
+        <button type="button" onClick={() => setLoginOpen(true)}>{t("signupAction")}</button>
+        <button type="button" aria-label={t("closeBanner")} onClick={() => setBannerDismissed(true)}><X size={18} aria-hidden="true" /></button>
+      </div>
+    )}
     <header className="site-header" ref={headerRef}>
       <Link className="wordmark" href="/">
         <LogoMark className="wordmark-mark" />
@@ -352,5 +361,6 @@ export function SiteHeader({
         </>
       )}
     </header>
+    </>
   );
 }

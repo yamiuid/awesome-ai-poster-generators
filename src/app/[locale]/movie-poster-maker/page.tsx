@@ -20,7 +20,7 @@ const movieFaqs = [
   ],
   [
     "Is this movie poster generator free?",
-    "Guests can make 1 watermarked 1K Low preview with a 45-second queue and attach 1 reference image without signing in. A free account adds 20 welcome credits via Google for about 10 watermarked 1K Low posters, and up to 2 reference images. Paid plans add more credits, higher resolutions, up to 5 reference images, and private history.",
+    "Guests can make 1 watermarked 1K Low preview with a 45-second queue and attach 1 reference image without signing in. A free account adds 20 welcome credits on signup for about 10 watermarked 1K Low posters, and up to 2 reference images. Paid plans add more credits, higher resolutions, up to 5 reference images, and private history.",
   ],
   [
     "Can I make a movie poster from a photo?",
@@ -383,7 +383,7 @@ export default async function MoviePosterMakerPage({ params }: RouteParams) {
             You can test the movie poster generator free before deciding whether
             it belongs in your production workflow. Guests get one lifetime watermarked 1K Low
             preview after a 45-second queue and can attach 1 reference image without signing up. A free
-            account adds 20 welcome credits via Google for about 10 watermarked 1K Low
+            account adds 20 welcome credits on signup for about 10 watermarked 1K Low
             posters, and up to 2 reference images, while paid plans add
             monthly credits, higher resolutions, more posters per run, up to 5
             reference images, and private history.

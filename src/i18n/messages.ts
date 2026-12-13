@@ -26,6 +26,9 @@ const englishMessages = {
     pricing: "Pricing",
     about: "About",
     freeToStart: "Free to start",
+    signupOffer: "Sign up for 20 free credits and create your first AI poster.",
+    signupAction: "Claim for free",
+    closeBanner: "Dismiss signup offer",
     creditsBalance: "{credits} credits available",
     openMenu: "Open menu",
     closeMenu: "Close menu",
@@ -36,7 +39,7 @@ const englishMessages = {
     loginTitle: "Your studio, kept close",
     loginHeading: "Sign in to start creating.",
     loginBody:
-      "Create a new account with Google for 20 welcome credits (about 10 watermarked 1K Low posters). Existing email accounts can still sign in with a code.",
+      "Create a new account for 20 welcome credits (about 10 watermarked 1K Low posters).",
   },
   footer: {
     tagline:
@@ -110,7 +113,7 @@ const englishMessages = {
     noSavedPostersBody:
       "Generate a poster and it will appear here for quick comparison.",
     guestHistory: "Guest posters stay in this browser for 24 hours.",
-    signInToKeep: "Continue with Google for about 10 watermarked 1K Low posters →",
+    signInToKeep: "Sign up for about 10 watermarked 1K Low posters →",
     download: "Download",
     useAsReference: "Use as reference",
     editAgain: "Edit again",
@@ -125,15 +128,15 @@ const englishMessages = {
     outputPolicy: "Read the AI use policy.",
     readPolicy: "Read the AI use policy.",
     freeAccount: "Free account",
-    guestLimitTitle: "20 welcome credits via Google · about 10 watermarked 1K Low posters",
+    guestLimitTitle: "20 welcome credits on signup · about 10 watermarked 1K Low posters",
     guestLimitBody:
-      "One free watermarked 1K preview · 45-second queue. Google signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
+      "One free watermarked 1K preview · 45-second queue. Signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
     guestOfferTitle: "Keep creating — start your next poster free",
     guestOfferBody:
-      "One free watermarked 1K preview · 45-second queue. Google signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
+      "One free watermarked 1K preview · 45-second queue. Signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
     guestReferenceTitle: "Guests can attach 1 reference image.",
     guestReferenceBody:
-      "One free watermarked 1K preview · 45-second queue. Google signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
+      "One free watermarked 1K preview · 45-second queue. Signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
     referenceLimitTitle: "Free accounts attach 2 reference images.",
     referenceLimitBody:
       "Upgrade to Creator or Studio to attach up to 5 reference images per generation.",
@@ -172,7 +175,7 @@ const englishMessages = {
     currentGenerating: "Current poster is generating",
     describeIdea: "Describe your poster idea",
     guestsQuota:
-      "One free watermarked 1K preview · 45-second queue. Google signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
+      "One free watermarked 1K preview · 45-second queue. Signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
     urlToPoster: "URL to poster",
     createFromLink: "Create a poster from your link",
     readPage: "Read the page",
@@ -245,7 +248,7 @@ const englishMessages = {
     eyebrow: "Simple, weighted credits",
     heading: "Pay for the directions worth keeping.",
     intro:
-      "One free watermarked 1K preview · 45-second queue. Google signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
+      "One free watermarked 1K preview · 45-second queue. Signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
     footnote:
       "Image engine: GPT Image 2.5 via APIMart. Outputs are AI-generated and should be reviewed before publication.",
     readRefundPolicy: "Read the policy.",
@@ -288,15 +291,15 @@ const englishMessages = {
     freeEyebrow: "Free / account",
     freeCadence: "/ forever",
     freeDescription:
-      "One free watermarked 1K preview · 45-second queue. Google signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
-    freeFeature1: "20 welcome credits via Google · about 10 watermarked 1K Low posters",
+      "One free watermarked 1K preview · 45-second queue. Signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
+    freeFeature1: "20 welcome credits on signup · about 10 watermarked 1K Low posters",
     freeFeature2: "1K output · Low quality · one poster per run",
     freeFeature3: "Watermarked downloads · 10-second queue",
     freeFeatureReferences: "Up to 2 reference images",
     freeFeature4: "7-day account history",
-    freeAudience: "20 welcome credits via Google · about 10 watermarked 1K Low posters",
+    freeAudience: "20 welcome credits on signup · about 10 watermarked 1K Low posters",
     packAudience: "One-time purchase — credits never expire.",
-    welcomeCreditsLine: "20 credits · one-time Google signup gift",
+    welcomeCreditsLine: "20 credits · one-time signup gift",
     packCreditsLine: "{credits} credits on purchase",
     creditsNoteMonthly: "Up to about {count} 1K images each month.",
     creditsNoteOnce: "About {count} 1K images in total.",
@@ -353,7 +356,7 @@ const englishMessages = {
     faqIntro: "Quick answers about credits, packs, and subscriptions.",
     faq1Question: "How do I get my free credits?",
     faq1Answer:
-      "One free watermarked 1K preview · 45-second queue. Google signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
+      "One free watermarked 1K preview · 45-second queue. Signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
     faq2Question: "How are credits deducted?",
     faq2Answer:
       "Each generation costs credits based on resolution and quality — a standard 1K poster costs 2 credits, while a 4K Max run costs 115. Each reference image in Image → Poster mode adds 1 credit, and how many you can attach depends on your plan: 1 as a guest, 2 with a free account, up to 5 on paid plans. Failed generations are never charged.",
@@ -380,7 +383,7 @@ const englishMessages = {
       "Early concepts are fragile. A brief that lives only in your head is hard to share with a client, a team, or your own taste. We wanted a tool that makes a first draft cheap: type a sentence, get one to four directions, and only then decide which one deserves real design time. That is the whole product.",
     howTitle: "How it works",
     howBody:
-      "One free watermarked 1K preview · 45-second queue. Google signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
+      "One free watermarked 1K preview · 45-second queue. Signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
     careTitle: "What we care about",
     careBody:
       "Generated images stay private by default — there is no public gallery. Free limits are enforced with a salted, hashed guest key rather than raw IP or browser data, prompts and outputs are never sold or used for advertising profiles, and every paid charge is processed by Waffo as the merchant of record. We publish our privacy policy, terms, refund rule, and AI-use policy in the footer so you can read exactly what happens to your material.",
@@ -478,13 +481,13 @@ const englishMessages = {
     howKeepLabel: "04 / KEEP",
     howKeepTitle: "Download your favorite direction.",
     howKeepBody:
-      "One free watermarked 1K preview · 45-second queue. Google signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
+      "One free watermarked 1K preview · 45-second queue. Signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
     howKeepAlt: "A finished poster being downloaded from the poster studio.",
     pricingCardTitle: "Creator · Studio · Scale",
     pricingMonth: "/ month",
     pricingFeature1: "Guests: 1 watermarked 1K preview · 45-second queue",
     pricingFeature2:
-      "Google signup: 20 credits for about 10 watermarked 1K Low posters",
+      "Signup: 20 credits for about 10 watermarked 1K Low posters",
     pricingFeature3:
       "Creator, Studio, and Scale plans add 500–3,000 monthly credits",
     pricingFeature4: "1K, 2K, and 4K exports",
@@ -497,7 +500,7 @@ const englishMessages = {
       "Start small, learn from the first result, and refine only what needs changing. These answers cover the practical details behind making a poster from text with the free studio.",
     faq1Question: "Is this really free?",
     faq1Answer:
-      "One free watermarked 1K preview · 45-second queue. Google signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
+      "One free watermarked 1K preview · 45-second queue. Signup: 20 credits for about 10 watermarked 1K Low posters · 10-second queue. Pay for watermark-free downloads, no added queue, and batches.",
     faq2Question: "What is an AI poster generator from text?",
     faq2Answer:
       "It turns a written brief into finished visual directions. Describe the subject, mood, audience, or words you want to see, and the studio turns that brief into multiple compositions.",
@@ -575,7 +578,7 @@ const englishMessages = {
   auth: {
     signInHeading: "Sign in or create a free account.",
     signInBody:
-      "Create new accounts with Google: 20 credits for about 10 watermarked 1K Low posters. Existing email accounts can still sign in with a code.",
+      "Create a new account for 20 credits for about 10 watermarked 1K Low posters.",
     continueWithGoogle: "Continue with Google",
     orUseEmail: "or sign in to an existing email account",
     emailAddress: "Email address",
@@ -771,6 +774,9 @@ const translated = {
       pricing: "價格",
       about: "關於",
       freeToStart: "免費開始",
+      signupOffer: "註冊即送 20 點，開始製作你的第一張 AI 海報。",
+      signupAction: "免費領取",
+      closeBanner: "關閉註冊提示",
       creditsBalance: "可用點數 {credits} 點",
       openMenu: "開啟選單",
       closeMenu: "關閉選單",
@@ -780,7 +786,7 @@ const translated = {
       loginTitle: "你的工作室，妥善保留",
       loginHeading: "登入後開始創作。",
       loginBody:
-        "新帳戶須透過 Google 註冊，贈送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報。既有電子郵件帳戶仍可使用驗證碼登入。",
+        "新帳戶註冊即送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報。",
     },
     footer: {
       ...englishMessages.footer,
@@ -809,7 +815,7 @@ const translated = {
         "早期概念很脆弱。只存在腦中的簡報，很難和客戶、團隊或自己的品味分享。我們想做一個讓第一稿成本很低的工具：輸入一句話，得到一到四個方向，再決定哪個值得投入真正的設計時間。這就是整個產品。",
       howTitle: "如何運作",
       howBody:
-        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。Google 註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
+        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
       careTitle: "我們重視的事",
       careBody:
         "生成圖片預設為私人，不設公開圖庫。免費限制使用加鹽雜湊的訪客識別碼，而不是原始 IP 或瀏覽器資料；提示詞與輸出不會被出售或用於廣告輪廓；所有付款由 Waffo 作為記錄商處理。頁尾提供隱私權政策、條款、退款規則與 AI 使用政策，讓你清楚了解素材如何被處理。",
@@ -928,7 +934,7 @@ const translated = {
       currentGenerating: "目前海報生成中",
       describeIdea: "描述你的海報想法",
       guestsQuota:
-        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。Google 註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
+        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
       creditBalance: "可用點數 {credits} 點",
       insufficientCreditsTitle: "你的點數已用完。",
       insufficientCreditsBody:
@@ -947,7 +953,7 @@ const translated = {
       eyebrow: "簡單透明的加權點數",
       heading: "為值得保留的方向付費。",
       intro:
-        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。Google 註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
+        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
       footnote:
         "圖像引擎：透過 APIMart 使用 GPT Image 2.5。AI 生成內容請在發布前審閱。",
       readRefundPolicy: "查看政策。",
@@ -971,8 +977,8 @@ const translated = {
       freeEyebrow: "免費／帳戶",
       freeCadence: "／永久",
       freeDescription:
-        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。Google 註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
-      freeFeature1: "Google 註冊送 20 點，約 10 張帶浮水印的 1K 低畫質海報",
+        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
+      freeFeature1: "註冊送 20 點，約 10 張帶浮水印的 1K 低畫質海報",
       freeFeature2: "1K 輸出 · low 品質 · 每次 1 張",
       freeFeature3: "帶浮水印下載 · 排隊 10 秒",
       freeFeatureReferences: "最多 2 張參考圖",
@@ -1043,7 +1049,7 @@ const translated = {
       ...englishMessages.auth,
       signInHeading: "登入或建立免費帳戶。",
       signInBody:
-        "新帳戶須使用 Google 註冊，贈送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報。既有電子郵件帳戶仍可使用驗證碼登入。",
+        "新帳戶註冊即送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報。",
       continueWithGoogle: "使用 Google 繼續",
       orUseEmail: "或登入既有電子郵件帳戶",
       emailAddress: "電子郵件地址",
@@ -1171,7 +1177,7 @@ const translated = {
       loginTitle: "あなたのスタジオを安全に",
       loginHeading: "ログインして作成を始める",
       loginBody:
-        "新規登録はGoogleのみ。20クレジットで透かし付き1K Low約10枚。既存メールアカウントはコードでログインできます。",
+        "新規登録で20クレジットを獲得。透かし付き1K Lowの海報を約10枚作成できます。",
     },
     footer: {
       ...englishMessages.footer,
@@ -1201,7 +1207,7 @@ const translated = {
         "初期のアイデアは繊細です。頭の中だけにあるブリーフは、クライアントやチーム、自分の感覚と共有しにくいもの。1文を入力して1〜4案を得てから、本当にデザイン時間をかける案を選べるツールを目指しました。それがこのプロダクトのすべてです。",
       howTitle: "仕組み",
       howBody:
-        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。Google登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
+        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。新規登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
       careTitle: "大切にしていること",
       careBody:
         "生成画像はデフォルトで非公開です。無料制限には生のIPやブラウザ情報ではなく、ソルト付きハッシュのゲストキーを使います。プロンプトや出力を販売したり広告プロフィールに使ったりせず、支払いは記録上の販売者であるWaffoが処理します。プライバシー、規約、返金、AI利用ポリシーを公開しています。",
@@ -1309,7 +1315,7 @@ const translated = {
       currentGenerating: "現在のポスターを生成中",
       describeIdea: "ポスターのアイデアを説明してください",
       guestsQuota:
-        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。Google登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
+        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。新規登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
       posterPreview: "ポスタープレビュー",
       retryPoster: "ポスターを読み込めませんでした。再試行",
       posterLoading: "ポスターを読み込み中…",
@@ -1321,7 +1327,7 @@ const translated = {
       eyebrow: "シンプルな従量クレジット",
       heading: "残したい方向性にだけ支払う",
       intro:
-        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。Google登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
+        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。新規登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
       footnote:
         "画像エンジン：APIMart経由のGPT Image 2.5。AI生成物は公開前に確認してください。",
       readRefundPolicy: "ポリシーを読む",
@@ -1344,15 +1350,15 @@ const translated = {
       freeEyebrow: "無料／アカウント",
       freeCadence: "／永久",
       freeDescription:
-        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。Google登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
-      freeFeature1: "Google登録で20クレジット・透かし付き1K Low約10枚",
+        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。新規登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
+      freeFeature1: "新規登録で20クレジット・透かし付き1K Low約10枚",
       freeFeature2: "1K出力・Low品質・1回1枚",
       freeFeature3: "透かし付き・待ち時間10秒",
       freeFeatureReferences: "参照画像は最大2枚",
       freeFeature4: "7日間の履歴",
-      freeAudience: "Google登録で20クレジット・透かし付き1K Low約10枚",
+      freeAudience: "新規登録で20クレジット・透かし付き1K Low約10枚",
       packAudience: "都度購入——クレジットは期限なし。",
-      welcomeCreditsLine: "20クレジット・Google登録時に一度のみ",
+      welcomeCreditsLine: "20クレジット・新規登録時に一度のみ",
       packCreditsLine: "購入時に{credits}クレジット",
       creditsNoteMonthly: "毎月最大約{count}枚の1K画像。",
       creditsNoteOnce: "合計で約{count}枚の1K画像。",
@@ -1421,7 +1427,7 @@ const translated = {
       faqIntro: "クレジット、パック、サブスクリプションについての簡単な回答。",
       faq1Question: "無料クレジットはどうやって受け取りますか？",
       faq1Answer:
-        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。Google登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
+        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。新規登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
       faq2Question: "クレジットはどう差し引かれますか？",
       faq2Answer:
         "生成ごとに解像度と品質に応じてクレジットが消費されます。標準の1Kポスターは2クレジット、4K Maxは115クレジットです。Image → Posterモードでは参照画像1枚につき1クレジットが加算され、添付できる枚数はプランによって異なります（ゲスト1枚、無料アカウント2枚、有料プランは最大5枚）。失敗した生成には課金されません。",
@@ -1443,7 +1449,7 @@ const translated = {
       ...englishMessages.auth,
       signInHeading: "ログインまたは無料アカウントを作成",
       signInBody:
-        "新規登録はGoogleのみ。20クレジットで透かし付き1K Low約10枚。既存メールアカウントはコードでログインできます。",
+        "新規登録で20クレジットを獲得。透かし付き1K Lowの海報を約10枚作成できます。",
       continueWithGoogle: "Googleで続ける",
       orUseEmail: "または既存メールアカウントでログイン",
       emailAddress: "メールアドレス",
@@ -1565,7 +1571,7 @@ const translated = {
       loginTitle: "Tu estudio, siempre contigo",
       loginHeading: "Inicia sesión para empezar a crear.",
       loginBody:
-        "Registra una cuenta con Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua. Las cuentas de correo existentes pueden acceder con código.",
+        "Regístrate y recibe 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua.",
     },
     footer: {
       ...englishMessages.footer,
@@ -1596,7 +1602,7 @@ const translated = {
         "Los primeros conceptos son frágiles. Un brief que solo vive en tu cabeza cuesta compartirlo con un cliente, un equipo o incluso con tu propio criterio. Queríamos abaratar el primer borrador: escribe una frase, recibe de una a cuatro direcciones y decide después cuál merece tiempo de diseño real. Ese es todo el producto.",
       howTitle: "Cómo funciona",
       howBody:
-        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro con Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
+        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
       careTitle: "Lo que nos importa",
       careBody:
         "Las imágenes generadas son privadas por defecto. Los límites gratuitos usan una clave de invitado cifrada con salt, no la IP ni datos directos del navegador; los prompts y resultados no se venden ni se usan para perfiles publicitarios; Waffo procesa cada cobro como vendedor registrado. Publicamos nuestras políticas para que sepas qué ocurre con tu material.",
@@ -1706,7 +1712,7 @@ const translated = {
       currentGenerating: "El póster actual se está generando",
       describeIdea: "Describe tu idea para el póster",
       guestsQuota:
-        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro con Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
+        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
       posterPreview: "Vista previa del póster",
       retryPoster: "No se pudo cargar el póster. Reintentar",
       posterLoading: "Cargando póster…",
@@ -1735,16 +1741,16 @@ const translated = {
       freeEyebrow: "Gratis／cuenta",
       freeCadence: "／para siempre",
       freeDescription:
-        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro con Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
-      freeFeature1: "Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua",
+        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
+      freeFeature1: "Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua",
       freeFeature2: "Salida 1K · calidad baja · 1 póster por generación",
       freeFeature3: "Con marca de agua · cola de 10 s",
       freeFeatureReferences: "Hasta 2 imágenes de referencia",
       freeFeature4: "Historial de 7 días",
-      freeAudience: "Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua",
+      freeAudience: "Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua",
       packAudience: "Compra única: los créditos nunca caducan.",
       welcomeCreditsLine:
-        "20 créditos · regalo único al registrarte con Google",
+        "20 créditos · regalo único al registrarte",
       packCreditsLine: "{credits} créditos al comprar",
       creditsNoteMonthly: "Hasta unos {count} pósters 1K al mes.",
       creditsNoteOnce: "Unos {count} pósters 1K en total.",
@@ -1818,7 +1824,7 @@ const translated = {
       faqIntro: "Respuestas rápidas sobre créditos, paquetes y suscripciones.",
       faq1Question: "¿Cómo consigo mis créditos gratis?",
       faq1Answer:
-        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro con Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
+        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
       faq2Question: "¿Cómo se descuentan los créditos?",
       faq2Answer:
         "Cada generación cuesta créditos según la resolución y la calidad: un póster 1K estándar cuesta 2 créditos y una ejecución 4K Max cuesta 115. Cada imagen de referencia en el modo Imagen → Póster añade 1 crédito, y cuántas puedes adjuntar depende de tu plan: 1 como invitado, 2 con una cuenta gratuita y hasta 5 en los planes de pago. Las generaciones fallidas nunca se cobran.",
@@ -1839,7 +1845,7 @@ const translated = {
       ...englishMessages.auth,
       signInHeading: "Inicia sesión o crea una cuenta gratuita.",
       signInBody:
-        "Registra una cuenta con Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua. Las cuentas de correo existentes pueden acceder con código.",
+        "Regístrate y recibe 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua.",
       continueWithGoogle: "Continuar con Google",
       orUseEmail: "o accede a una cuenta de correo existente",
       emailAddress: "Correo electrónico",
@@ -1964,7 +1970,7 @@ const translated = {
       loginTitle: "استوديوك محفوظ لك",
       loginHeading: "سجّل الدخول لبدء الإنشاء.",
       loginBody:
-        "الحسابات الجديدة عبر Google فقط: رصيد 20 لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية. يمكن للحسابات البريدية الحالية الدخول برمز.",
+        "التسجيل يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية.",
     },
     footer: {
       ...englishMessages.footer,
@@ -1994,7 +2000,7 @@ const translated = {
         "الأفكار الأولى حساسة. من الصعب مشاركة وصف لا يعيش إلا في ذهنك مع عميل أو فريق أو حتى ذوقك الخاص. أردنا أداة تجعل المسودة الأولى منخفضة التكلفة: اكتب جملة، واحصل على اتجاه إلى أربعة اتجاهات، ثم قرر ما يستحق وقت التصميم الحقيقي. هذا هو المنتج كله.",
       howTitle: "كيف تعمل",
       howBody:
-        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل عبر Google يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
+        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
       careTitle: "ما نهتم به",
       careBody:
         "تبقى الصور المُنشأة خاصة افتراضيًا. تُفرض الحدود المجانية باستخدام مفتاح زائر مجزأ مع إضافة salt بدلًا من عنوان IP أو بيانات المتصفح الخام؛ ولا تُباع الطلبات والنتائج أو تُستخدم لملفات إعلانية؛ وتعالج Waffo كل دفعة بصفتها التاجر المسجل. ننشر سياسات الخصوصية والشروط والاسترداد واستخدام الذكاء الاصطناعي بوضوح.",
@@ -2099,7 +2105,7 @@ const translated = {
       currentGenerating: "جارٍ إنشاء الملصق الحالي",
       describeIdea: "صف فكرة ملصقك",
       guestsQuota:
-        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل عبر Google يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
+        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
       posterPreview: "معاينة الملصق",
       retryPoster: "تعذر تحميل الملصق. إعادة المحاولة",
       posterLoading: "جارٍ تحميل الملصق…",
@@ -2127,15 +2133,15 @@ const translated = {
       freeEyebrow: "مجاني／حساب",
       freeCadence: "／دائمًا",
       freeDescription:
-        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل عبر Google يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
-      freeFeature1: "Google: رصيد 20 لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية",
+        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
+      freeFeature1: "التسجيل: رصيد 20 لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية",
       freeFeature2: "إخراج 1K · جودة منخفضة · ملصق واحد في كل مرة",
       freeFeature3: "بعلامة مائية · انتظار 10 ثوانٍ",
       freeFeatureReferences: "حتى صورتين مرجعيتين",
       freeFeature4: "سجل لمدة 7 أيام",
-      freeAudience: "Google: رصيد 20 لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية",
+      freeAudience: "التسجيل: رصيد 20 لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية",
       packAudience: "شراء لمرة واحدة — الأرصدة لا تنتهي صلاحيتها.",
-      welcomeCreditsLine: "رصيد 20 · هدية تسجيل Google لمرة واحدة",
+      welcomeCreditsLine: "رصيد 20 · هدية تسجيل لمرة واحدة",
       packCreditsLine: "{credits} رصيدًا عند الشراء",
       creditsNoteMonthly: "حتى نحو {count} ملصقًا بدقة 1K كل شهر.",
       creditsNoteOnce: "نحو {count} ملصقًا بدقة 1K إجمالًا.",
@@ -2205,7 +2211,7 @@ const translated = {
       faqIntro: "أجوبة سريعة عن الأرصدة والحزم والاشتراكات.",
       faq1Question: "كيف أحصل على أرصدتي المجانية؟",
       faq1Answer:
-        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل عبر Google يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
+        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
       faq2Question: "كيف تُخصم الأرصدة؟",
       faq2Answer:
         "تكلّف كل عملية إنشاء أرصدة حسب الدقة والجودة: ملصق 1K القياسي يكلّف رصيدين، وتشغيل 4K Max يكلّف 115. كل صورة مرجعية في وضع Image → Poster تضيف رصيدًا واحدًا، وعدد الصور التي يمكنك إرفاقها يعتمد على خطتك: صورة واحدة كزائر، وصورتان بحساب مجاني، وحتى 5 في الخطط المدفوعة. لا تُحتسب عمليات الإنشاء الفاشلة.",
@@ -2226,7 +2232,7 @@ const translated = {
       ...englishMessages.auth,
       signInHeading: "سجّل الدخول أو أنشئ حسابًا مجانيًا.",
       signInBody:
-        "الحسابات الجديدة عبر Google فقط: رصيد 20 لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية. يمكن للحسابات البريدية الحالية الدخول برمز.",
+        "التسجيل يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية.",
       continueWithGoogle: "المتابعة باستخدام Google",
       orUseEmail: "أو ادخل إلى حساب بريد إلكتروني حالي",
       emailAddress: "البريد الإلكتروني",
@@ -2376,7 +2382,7 @@ const coverageTranslations = {
       noSavedPosters: "還沒有已儲存的海報",
       noSavedPostersBody: "生成海報後，就能在這裡快速比較。",
       guestHistory: "訪客海報會保留在此瀏覽器 24 小時。",
-      signInToKeep: "Google 註冊，體驗約 10 張帶浮水印的 1K 低畫質海報 →",
+      signInToKeep: "註冊，體驗約 10 張帶浮水印的 1K 低畫質海報 →",
       download: "下載",
       useAsReference: "作為參考圖",
       editAgain: "再次編輯",
@@ -2384,15 +2390,15 @@ const coverageTranslations = {
       describeBrief: "描述你想要的海報：主題、氣氛或文案。",
       waitForCurrent: "請等待目前的生成完成，再開始下一次。",
       outputPolicy: "閱讀 AI 使用政策。",
-      guestLimitTitle: "Google 註冊送 20 點，約 10 張帶浮水印的 1K 低畫質海報",
+      guestLimitTitle: "註冊送 20 點，約 10 張帶浮水印的 1K 低畫質海報",
       guestLimitBody:
-        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。Google 註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
+        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
       guestOfferTitle: "繼續創作，下一張免費開始",
       guestOfferBody:
-        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。Google 註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
+        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
       guestReferenceTitle: "訪客僅能上傳 1 張參考圖。",
       guestReferenceBody:
-        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。Google 註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
+        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
       referenceLimitTitle: "免費帳戶最多可上傳 2 張參考圖。",
       referenceLimitBody:
         "升級 Creator 或 Studio 方案，每次生成最多可上傳 5 張參考圖。",
@@ -2472,7 +2478,7 @@ const coverageTranslations = {
       faqIntro: "關於點數、點數包與訂閱的快速解答。",
       faq1Question: "免費點數怎麼領取？",
       faq1Answer:
-        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。Google 註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
+        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
       faq2Question: "點數是怎麼扣的？",
       faq2Answer:
         "每次生成依解析度與品質扣點：標準 1K 海報每張 2 點，4K 最高品質每張 115 點。圖生圖模式每張參考圖加 1 點，可上傳張數依方案而定：訪客 1 張、免費帳戶 2 張、付費方案最多 5 張。生成失敗不扣點。",
@@ -2546,12 +2552,12 @@ const coverageTranslations = {
       howKeepLabel: "04／保留",
       howKeepTitle: "下載你最喜歡的方向。",
       howKeepBody:
-        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。Google 註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
+        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
       howKeepAlt: "從海報工作室下載完成的海報。",
       pricingCardTitle: "Creator · Studio · Scale",
       pricingMonth: "／月",
       pricingFeature1: "訪客：終身 1 張 1K 水印預覽，排隊 45 秒",
-      pricingFeature2: "Google 註冊送 20 點，約 10 張帶浮水印的 1K 低畫質海報",
+      pricingFeature2: "註冊送 20 點，約 10 張帶浮水印的 1K 低畫質海報",
       pricingFeature3: "Creator、Studio 與 Scale 方案每月提供 500–3,000 點",
       pricingFeature4: "1K、2K 與 4K 匯出",
       pricingFeature5: "中等、高與最高完成度",
@@ -2562,7 +2568,7 @@ const coverageTranslations = {
         "從小處開始，從第一個結果學習，只調整真正需要改變的地方。以下回答文字製作海報與免費工作室的實際問題。",
       faq1Question: "真的免費嗎？",
       faq1Answer:
-        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。Google 註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
+        "訪客終身 1 張帶浮水印的 1K 預覽，排隊 45 秒。註冊送 20 點，約可生成 10 張帶浮水印的 1K 低畫質海報，排隊 10 秒。付費解鎖無浮水印、免額外排隊與批量生成。",
       faq2Question: "什麼是文字 AI 海報生成器？",
       faq2Answer:
         "它會把文字簡報轉成完成的視覺方向。描述想呈現的主題、氣氛、受眾或文字，工作室就會將簡報轉成多種構圖。",
@@ -2732,7 +2738,7 @@ const coverageTranslations = {
       noSavedPosters: "保存されたポスターはまだありません",
       noSavedPostersBody: "ポスターを生成すると、ここで簡単に比較できます。",
       guestHistory: "ゲストのポスターはこのブラウザに24時間保存されます。",
-      signInToKeep: "Google登録で透かし付き1K Low約10枚を体験 →",
+      signInToKeep: "新規登録で透かし付き1K Low約10枚を体験 →",
       download: "ダウンロード",
       useAsReference: "参考画像にする",
       editAgain: "もう一度編集",
@@ -2741,15 +2747,15 @@ const coverageTranslations = {
         "作りたいポスターを、テーマ・雰囲気・コピーで説明してください。",
       waitForCurrent: "現在の生成が終わるまでお待ちください。",
       outputPolicy: "AI 利用ポリシーを読む。",
-      guestLimitTitle: "Google登録で20クレジット・透かし付き1K Low約10枚",
+      guestLimitTitle: "新規登録で20クレジット・透かし付き1K Low約10枚",
       guestLimitBody:
-        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。Google登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
+        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。新規登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
       guestOfferTitle: "創作を続けよう。次の1枚は無料でスタート",
       guestOfferBody:
-        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。Google登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
+        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。新規登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
       guestReferenceTitle: "ゲストは参照画像を1枚まで添付できます。",
       guestReferenceBody:
-        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。Google登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
+        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。新規登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
       referenceLimitTitle: "無料アカウントの参照画像は2枚までです。",
       referenceLimitBody:
         "Creator または Studio にアップグレードすると、1回の生成で参照画像を最大5枚まで添付できます。",
@@ -2889,13 +2895,13 @@ const coverageTranslations = {
       howKeepLabel: "04／保存",
       howKeepTitle: "お気に入りの方向をダウンロードします。",
       howKeepBody:
-        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。Google登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
+        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。新規登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
       howKeepAlt:
         "ポスタースタジオから完成したポスターをダウンロードしている画面。",
       pricingMonth: "／月",
       pricingCardTitle: "Creator・Studio・Scale",
       pricingFeature1: "ゲスト：透かし付き1Kを生涯1枚・45秒待ち",
-      pricingFeature2: "Google登録：20クレジットで透かし付き1K Low約10枚",
+      pricingFeature2: "新規登録：20クレジットで透かし付き1K Low約10枚",
       pricingFeature3:
         "Creator・Studio・Scaleプランでは毎月500〜3,000クレジット",
       pricingFeature4: "1K、2K、4K の書き出し",
@@ -2908,7 +2914,7 @@ const coverageTranslations = {
         "まず小さく始め、最初の結果から学び、変えるべき部分だけを整えます。以下では無料スタジオでテキストからポスターを作る際の実用的な疑問に答えます。",
       faq1Question: "本当に無料ですか？",
       faq1Answer:
-        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。Google登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
+        "ゲストは透かし付き1Kプレビューを生涯1枚、待ち時間45秒。新規登録で20クレジット（透かし付き1K Low約10枚）、待ち時間10秒。有料で透かしなし、追加待ち時間なし、一括生成。",
       faq2Question: "テキストから作る AI ポスター生成ツールとは？",
       faq2Answer:
         "文章のブリーフを完成したビジュアルの方向に変えるツールです。テーマ、雰囲気、対象、必要な言葉を説明すると、スタジオが複数の構図を作ります。",
@@ -3117,7 +3123,7 @@ const coverageTranslations = {
         "Genera un póster y aparecerá aquí para compararlo rápidamente.",
       guestHistory:
         "Los pósteres de invitados permanecen en este navegador durante 24 horas.",
-      signInToKeep: "Google: prueba unos 10 pósters 1K de calidad baja con marca de agua →",
+      signInToKeep: "Regístrate y prueba unos 10 pósters 1K de calidad baja con marca de agua →",
       download: "Descargar",
       useAsReference: "Usar como referencia",
       editAgain: "Editar de nuevo",
@@ -3127,16 +3133,16 @@ const coverageTranslations = {
       waitForCurrent:
         "Espera a que termine la generación actual antes de iniciar otra.",
       outputPolicy: "Leer la política de uso de IA.",
-      guestLimitTitle: "Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua",
+      guestLimitTitle: "Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua",
       guestLimitBody:
-        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro con Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
+        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
       guestOfferTitle: "Sigue creando: empieza tu próximo póster gratis",
       guestOfferBody:
-        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro con Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
+        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
       guestReferenceTitle:
         "Los invitados pueden adjuntar 1 imagen de referencia.",
       guestReferenceBody:
-        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro con Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
+        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
       referenceLimitTitle:
         "Las cuentas gratuitas admiten 2 imágenes de referencia.",
       referenceLimitBody:
@@ -3216,7 +3222,7 @@ const coverageTranslations = {
       eyebrow: "Créditos simples y ponderados",
       heading: "Paga por las direcciones que vale la pena conservar.",
       intro:
-        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro con Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
+        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
       footnote:
         "Motor de imágenes: GPT Image 2.5 mediante APIMart. Los resultados son generados por IA y deben revisarse antes de publicarse.",
       readRefundPolicy: "Leer la política.",
@@ -3295,12 +3301,12 @@ const coverageTranslations = {
       howKeepLabel: "04／CONSERVAR",
       howKeepTitle: "Descarga tu dirección favorita.",
       howKeepBody:
-        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro con Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
+        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
       howKeepAlt: "Un póster terminado que se descarga desde el estudio.",
       pricingMonth: "／mes",
       pricingCardTitle: "Creator · Studio · Scale",
       pricingFeature1: "Invitados: 1 vista previa 1K con marca · cola de 45 s",
-      pricingFeature2: "Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca",
+      pricingFeature2: "Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca",
       pricingFeature3:
         "Los planes Creator, Studio y Scale añaden entre 500 y 3.000 créditos al mes",
       pricingFeature4: "Exportaciones 1K, 2K y 4K",
@@ -3314,7 +3320,7 @@ const coverageTranslations = {
         "Empieza con algo pequeño, aprende del primer resultado y ajusta solo lo que necesite cambiar. Estas respuestas cubren los detalles prácticos de crear un póster desde texto con el estudio gratuito.",
       faq1Question: "¿De verdad es gratis?",
       faq1Answer:
-        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro con Google: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
+        "Invitados: 1 vista previa 1K con marca de agua de por vida y 45 s de cola. Registro: 20 créditos para unos 10 pósters 1K de calidad baja con marca de agua y 10 s de cola. Paga para quitar la marca, la cola adicional y generar en lote.",
       faq2Question:
         "¿Qué es un generador de pósteres con IA a partir de texto?",
       faq2Answer:
@@ -3525,7 +3531,7 @@ const coverageTranslations = {
       noSavedPosters: "لا توجد ملصقات محفوظة بعد",
       noSavedPostersBody: "أنشئ ملصقًا وسيظهر هنا للمقارنة السريعة.",
       guestHistory: "تبقى ملصقات الزائر في هذا المتصفح لمدة 24 ساعة.",
-      signInToKeep: "Google: جرّب نحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية ←",
+      signInToKeep: "سجّل وجرّب نحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية ←",
       download: "تنزيل",
       useAsReference: "استخدامه كصورة مرجعية",
       editAgain: "تعديل مرة أخرى",
@@ -3533,15 +3539,15 @@ const coverageTranslations = {
       describeBrief: "صف الملصق الذي تريده: موضوعًا أو مزاجًا أو نصًا.",
       waitForCurrent: "انتظر انتهاء العملية الحالية قبل بدء عملية أخرى.",
       outputPolicy: "اقرأ سياسة استخدام الذكاء الاصطناعي.",
-      guestLimitTitle: "Google: رصيد 20 لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية",
+      guestLimitTitle: "التسجيل: رصيد 20 لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية",
       guestLimitBody:
-        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل عبر Google يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
+        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
       guestOfferTitle: "واصل الإبداع وابدأ ملصقك التالي مجانًا",
       guestOfferBody:
-        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل عبر Google يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
+        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
       guestReferenceTitle: "يمكن للزائر إرفاق صورة مرجعية واحدة.",
       guestReferenceBody:
-        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل عبر Google يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
+        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
       referenceLimitTitle: "الحسابات المجانية تسمح بصورتين مرجعيتين.",
       referenceLimitBody:
         "قم بالترقية إلى Creator أو Studio لإرفاق ما يصل إلى 5 صور مرجعية في كل عملية إنشاء.",
@@ -3616,7 +3622,7 @@ const coverageTranslations = {
       eyebrow: "أرصدة بسيطة ومرجّحة",
       heading: "ادفع مقابل الاتجاهات التي تستحق الاحتفاظ بها.",
       intro:
-        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل عبر Google يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
+        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
       footnote:
         "محرك الصور: GPT Image 2.5 عبر APIMart. الصور مولّدة بالذكاء الاصطناعي ويجب مراجعتها قبل النشر.",
       readRefundPolicy: "اقرأ السياسة.",
@@ -3688,12 +3694,12 @@ const coverageTranslations = {
       howKeepLabel: "04／احتفاظ",
       howKeepTitle: "نزّل الاتجاه المفضل لديك.",
       howKeepBody:
-        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل عبر Google يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
+        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
       howKeepAlt: "تنزيل ملصق مكتمل من استوديو الملصقات.",
       pricingMonth: "／شهريًا",
       pricingCardTitle: "Creator · Studio · Scale",
       pricingFeature1: "للزائر معاينة 1K واحدة بعلامة مائية وانتظار 45 ثانية",
-      pricingFeature2: "Google: رصيد 20 لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية",
+      pricingFeature2: "التسجيل: رصيد 20 لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية",
       pricingFeature3:
         "تضيف خطط Creator وStudio وScale ما بين 500 و3,000 رصيد شهريًا",
       pricingFeature4: "تصدير بدقة 1K و2K و4K",
@@ -3706,7 +3712,7 @@ const coverageTranslations = {
         "ابدأ بخطوة صغيرة، وتعلّم من النتيجة الأولى، ونقّح ما يحتاج إلى تغيير فقط. تغطي هذه الإجابات التفاصيل العملية لإنشاء ملصق من النص باستخدام الاستوديو المجاني.",
       faq1Question: "هل الخدمة مجانية حقًا؟",
       faq1Answer:
-        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل عبر Google يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
+        "للزائر معاينة 1K واحدة بعلامة مائية مدى الحياة وانتظار 45 ثانية. التسجيل يمنح 20 رصيدًا لنحو 10 ملصقات 1K منخفضة الجودة بعلامة مائية وانتظار 10 ثوانٍ. الدفع يتيح إزالة العلامة وتجاوز الانتظار الإضافي والتوليد الدفعي.",
       faq2Question: "ما مولّد الملصقات بالذكاء الاصطناعي من النص؟",
       faq2Answer:
         "إنه يحول موجزًا مكتوبًا إلى اتجاهات بصرية مكتملة. صف الموضوع أو المزاج أو الجمهور أو الكلمات التي تريد ظهورها، وسيحوّل الاستوديو الموجز إلى تكوينات متعددة.",

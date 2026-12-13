@@ -149,7 +149,7 @@ export async function createGeneration(
       throw new AppError(
         actor.mode === "guest" ? "GUEST_LIMIT_REACHED" : "INSUFFICIENT_CREDITS",
         actor.mode === "guest"
-          ? "You have used your free guest preview. Continue with Google for 20 welcome credits (about 10 watermarked 1K Low posters)."
+          ? "You have used your free guest preview. Sign up for 20 welcome credits (about 10 watermarked 1K Low posters)."
           : "You do not have enough credits for this generation.",
         429,
       );
