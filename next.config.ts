@@ -26,6 +26,7 @@ const nextConfig: NextConfig = {
       "https://www.clarity.ms",
       "https://*.clarity.ms",
       "https://challenges.cloudflare.com",
+      "https://www.pvuv.ai",
       ...(process.env["NODE_ENV"] === "development" ? ["'unsafe-eval'"] : []),
     ];
     return [
@@ -47,7 +48,7 @@ const nextConfig: NextConfig = {
             value: [
               "default-src 'self'",
               `script-src ${scriptSources.join(" ")}`,
-              "connect-src 'self' https://*.supabase.co https://www.google-analytics.com https://*.clarity.ms https://*.bing.com https://challenges.cloudflare.com",
+              "connect-src 'self' https://*.supabase.co https://www.google-analytics.com https://*.clarity.ms https://*.bing.com https://challenges.cloudflare.com https://in.pvuv.ai",
               "img-src 'self' data: blob: https://images.texttoposter.com https://*.r2.dev https://*.supabase.co https://*.clarity.ms https://*.bing.com https://www.google-analytics.com https://lh3.googleusercontent.com",
               "font-src 'self' data:",
               "style-src 'self' 'unsafe-inline'",
